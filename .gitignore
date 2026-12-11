@@ -1,0 +1,5 @@
+# Generated local test binaries and scratch files
+.local/
+*.o
+*.dSYM/
+.DS_Store

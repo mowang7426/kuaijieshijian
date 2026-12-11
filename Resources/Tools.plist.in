@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>title</key><string>更多工具</string>
+    <key>items</key>
+    <array>
+        <dict>
+            <key>cell</key><string>PSGroupCell</string>
+            <key>label</key><string>实时网速</string>
+            <key>footerText</key><string>仅在气泡显示时统计 Wi-Fi 与蜂窝接口字节计数，不读取流量内容，也不发起网络请求。</string>
+        </dict>
+        <dict>
+            <key>cell</key><string>PSSwitchCell</string>
+            <key>label</key><string>显示实时网速</string>
+            <key>key</key><string>NetworkSpeedEnabled</string>
+            <key>default</key><true/>
+            <key>defaults</key><string>@PACKAGE_ID@</string>
+            <key>PostNotification</key><string>@PACKAGE_ID@/changed</string>
+        </dict>
+        <dict>
+            <key>cell</key><string>PSGroupCell</string>
+            <key>label</key><string>设备信息</string>
+            <key>footerText</key><string>以下九项默认关闭，仅在气泡显示时采样。充电实测为电池侧电压×电流，正值充入、负值放电；适配器功率是额定值。电池健康为满充/设计容量比估算，不等于设置中的健康度。CPU 频率若系统不提供则显示暂不可用；内存为真实空闲页，存储为可用空间；热压力不是温度；IP 不查询公网；运行时间含休眠。</string>
+        </dict>
+        <dict>
+            <key>cell</key><string>PSSwitchCell</string>
+            <key>label</key><string>充电信息</string>
+            <key>key</key><string>ChargingInfoEnabled</string>
+            <key>default</key><false/>
+            <key>defaults</key><string>@PACKAGE_ID@</string>
+            <key>PostNotification</key><string>@PACKAGE_ID@/changed</string>
+        </dict>
+        <dict>
+            <key>cell</key><string>PSSwitchCell</string>
+            <key>label</key><string>电池信息</string>
+            <key>key</key><string>BatteryInfoEnabled</string>
+            <key>default</key><false/>
+            <key>defaults</key><string>@PACKAGE_ID@</string>
+            <key>PostNotification</key><string>@PACKAGE_ID@/changed</string>
+        </dict>
+        <dict>
+            <key>cell</key><string>PSSwitchCell</string>
+            <key>label</key><string>CPU 使用率</string>
+            <key>key</key><string>CPUInfoEnabled</string>
+            <key>default</key><false/>
+            <key>defaults</key><string>@PACKAGE_ID@</string>
+            <key>PostNotification</key><string>@PACKAGE_ID@/changed</string>
+        </dict>
+        <dict>
+            <key>cell</key><string>PSSwitchCell</string>
+            <key>label</key><string>真实空闲内存</string>
+            <key>key</key><string>MemoryInfoEnabled</string>
+            <key>default</key><false/>
+            <key>defaults</key><string>@PACKAGE_ID@</string>
+            <key>PostNotification</key><string>@PACKAGE_ID@/changed</string>
+        </dict>
+        <dict>
+            <key>cell</key><string>PSSwitchCell</string>
+            <key>label</key><string>可用存储空间</string>
+            <key>key</key><string>StorageInfoEnabled</string>
+            <key>default</key><false/>
+            <key>defaults</key><string>@PACKAGE_ID@</string>
+            <key>PostNotification</key><string>@PACKAGE_ID@/changed</string>
+        </dict>
+        <dict>
+            <key>cell</key><string>PSSwitchCell</string>
+            <key>label</key><string>系统热压力</string>
+            <key>key</key><string>ThermalInfoEnabled</string>
+            <key>default</key><false/>
+            <key>defaults</key><string>@PACKAGE_ID@</string>
+            <key>PostNotification</key><string>@PACKAGE_ID@/changed</string>
+        </dict>
+        <dict>
+            <key>cell</key><string>PSSwitchCell</string>
+            <key>label</key><string>本地接口 IP</string>
+            <key>key</key><string>NetworkIPInfoEnabled</string>
+            <key>default</key><false/>
+            <key>defaults</key><string>@PACKAGE_ID@</string>
+            <key>PostNotification</key><string>@PACKAGE_ID@/changed</string>
+        </dict>
+        <dict>
+            <key>cell</key><string>PSSwitchCell</string>
+            <key>label</key><string>运行时间（含休眠）</string>
+            <key>key</key><string>UptimeInfoEnabled</string>
+            <key>default</key><false/>
+            <key>defaults</key><string>@PACKAGE_ID@</string>
+            <key>PostNotification</key><string>@PACKAGE_ID@/changed</string>
+        </dict>
+        <dict>
+            <key>cell</key><string>PSSwitchCell</string>
+            <key>label</key><string>蓝牙设备电量</string>
+            <key>key</key><string>BluetoothInfoEnabled</string>
+            <key>default</key><false/>
+            <key>defaults</key><string>@PACKAGE_ID@</string>
+            <key>PostNotification</key><string>@PACKAGE_ID@/changed</string>
+        </dict>
+        <dict>
+            <key>cell</key><string>PSGroupCell</string>
+            <key>label</key><string>数据范围</string>
+            <key>footerText</key><string>仅只读系统已上报的数据，不扫描、不连接蓝牙，不访问定位或发起网络请求。蓝牙列表仅含系统电池服务已连接且可识别的外接设备，不能保证所有配件均上报电量。私有指标可能受机型与系统权限限制；缺失数据显示“暂不可用”，不填入推测值。</string>
+        </dict>
+    </array>
+</dict>
+</plist>

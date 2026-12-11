@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>@PACKAGE_ID@.preferences</string>
+<key>CFBundleName</key><string>QuickTimeFestivalPrefs</string>
+<key>CFBundleDisplayName</key><string>快捷时间 · 节日版</string>
+<key>CFBundleExecutable</key><string>QuickTimeFestivalPrefs</string>
+<key>CFBundlePackageType</key><string>BNDL</string>
+<key>CFBundleVersion</key><string>@VERSION@</string>
+<key>CFBundleShortVersionString</key><string>@VERSION@</string>
+<key>NSPrincipalClass</key><string>QTRootListController</string>
+<key>MinimumOSVersion</key><string>16.0</string>
+</dict></plist>

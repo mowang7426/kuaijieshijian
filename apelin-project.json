@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "projectID": "b8457025-ba41-44e8-bab0-71c39a79deba",
+  "kind": "workspace",
+  "buildSystem": "external",
+  "displayName": "快捷时间",
+  "autoName": false,
+  "external": {
+    "script": "Tools/build.sh",
+    "interpreter": "sh",
+    "arguments": []
+  }
+}
